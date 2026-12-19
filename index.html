@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The Wealth Signal | Unlock Your Wealth Potential</title>
+
+<meta name="description" content="Transform your money mindset. Download your free wealth-building ebook from The Wealth Signal.">
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+header {
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #242424;
+}
+
+.logo {
+    color: #d6ad55;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: white;
+}
+
+nav a {
+    color: #ccc;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 13px;
+}
+
+.hero {
+    min-height: 650px;
+    padding: 100px 8%;
+    text-align: center;
+    background:
+    linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.9)),
+    url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1600&q=80');
+
+    background-size: cover;
+    background-position: center;
+}
+
+.tag {
+    display: inline-block;
+    border: 1px solid #c9a34c;
+    color: #d6ad55;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 7vw, 75px);
+    max-width: 900px;
+    margin: auto;
+    line-height: 1.15;
+}
+
+.hero h1 span {
+    color: #d6ad55;
+}
+
+.hero p {
+    color: #c4c4c4;
+    max-width: 650px;
+    margin: 25px auto;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.gold-btn {
+    display: inline-block;
+    background: linear-gradient(135deg,#f5d477,#b58a32);
+    color: #080808;
+    padding: 17px 35px;
+    border-radius: 5px;
+    font-weight: 800;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.gold-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px #b58a3244;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    padding: 45px 20px;
+    border-bottom: 1px solid #222;
+    text-align: center;
+}
+
+.stat h2 {
+    color: #d6ad55;
+    font-size: 25px;
+}
+
+.stat p {
+    color: #888;
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+.section {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.section h2 span {
+    color: #d6ad55;
+}
+
+.section-desc {
+    color: #999;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.feature {
+    padding: 35px 25px;
+    background: #111;
+    border: 1px solid #292929;
+    border-radius: 8px;
+}
+
+.feature .icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.feature h3 {
+    color: #d6ad55;
+    margin-bottom: 15px;
+}
+
+.feature p {
+    color: #999;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.ebook-section {
+    background: linear-gradient(135deg,#15120b,#080808);
+    padding: 90px 8%;
+    text-align: center;
+    border-top: 1px solid #292319;
+    border-bottom: 1px solid #292319;
+}
+
+.ebook-card {
+    max-width: 750px;
+    margin: 40px auto 0;
+    padding: 45px 30px;
+    background: #101010;
+    border: 1px solid #b58a32;
+    border-radius: 12px;
+}
+
+.ebook-cover {
+    width: 170px;
+    height: 230px;
+    margin: auto;
+    padding: 25px 15px;
+    background: linear-gradient(145deg,#171717,#30230d);
+    border: 2px solid #d6ad55;
+    box-shadow: 10px 10px 25px #000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.ebook-cover h3 {
+    font-family: 'Playfair Display',serif;
+    color: #e4bd63;
+    font-size: 24px;
+    line-height: 1.3;
+}
+
+.ebook-cover p {
+    color: white;
+    font-size: 9px;
+    margin-top: 15px;
+    letter-spacing: 2px;
+}
+
+.ebook-card h2 {
+    font-family: 'Playfair Display',serif;
+    margin: 30px 0 15px;
+    font-size: 30px;
+}
+
+.ebook-card p {
+    color: #aaa;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.benefits {
+    max-width: 450px;
+    margin: 25px auto;
+    text-align: left;
+}
+
+.benefits p {
+    margin: 12px 0;
+    color: #ddd;
+}
+
+.benefits span {
+    color: #d6ad55;
+    margin-right: 10px;
+}
+
+.locker-note {
+    font-size: 11px !important;
+    color: #888 !important;
+    margin-top: 20px;
+}
+
+.testimonial {
+    background: #101010;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.testimonial h2 {
+    font-family: 'Playfair Display',serif;
+    color: #d6ad55;
+}
+
+.testimonial p {
+    max-width: 650px;
+    margin: 20px auto;
+    color: #aaa;
+    line-height: 1.8;
+}
+
+footer {
+    padding: 35px 8%;
+    text-align: center;
+    border-top: 1px solid #222;
+}
+
+footer p {
+    color: #777;
+    font-size: 11px;
+    line-height: 2;
+}
+
+footer a {
+    color: #d6ad55;
+    text-decoration: none;
+}
+
+@media(max-width:600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 11px;
+    }
+
+    .hero {
+        padding: 90px 6%;
+    }
+
+    .stats {
+        gap: 25px;
+    }
+
+    .section h2 {
+        font-size: 32px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        THE <span>WEALTH SIGNAL</span>
+    </div>
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#ebook">FREE EBOOK</a>
+    </nav>
+
+</header>
+
+
+<section class="hero" id="home">
+
+    <div class="tag">YOUR JOURNEY TO FINANCIAL GROWTH STARTS HERE</div>
+
+    <h1>
+        Think Wealthy.<br>
+        Build Your <span>Future.</span>
+    </h1>
+
+    <p>
+        Wealth begins in the mind before it appears in your bank account.
+        Discover powerful ideas about money, discipline, financial
+        intelligence and building long-term wealth.
+    </p>
+
+    <a href="#ebook" class="gold-btn">
+        GET YOUR FREE EBOOK →
+    </a>
+
+</section>
+
+
+<div class="stats">
+
+    <div class="stat">
+        <h2>01</h2>
+        <p>CHANGE YOUR MINDSET</p>
+    </div>
+
+    <div class="stat">
+        <h2>02</h2>
+        <p>MASTER YOUR MONEY</p>
+    </div>
+
+    <div class="stat">
+        <h2>03</h2>
+        <p>BUILD YOUR FUTURE</p>
+    </div>
+
+</div>
+
+
+<section class="section" id="about">
+
+    <h2>The <span>Wealth Mindset</span></h2>
+
+    <p class="section-desc">
+        Success is not just about earning more money.
+        It is about developing the habits, knowledge and discipline
+        required to make better financial decisions.
+    </p>
+
+    <div class="features">
+
+        <div class="feature">
+
+            <div class="icon">💰</div>
+
+            <h3>Money Mindset</h3>
+
+            <p>
+                Develop a healthier relationship with money
+                and learn to think beyond your current circumstances.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <div class="icon">📈</div>
+
+            <h3>Financial Growth</h3>
+
+            <p>
+                Explore financial education, investing principles
+                and strategies for building long-term wealth.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <div class="icon">🎯</div>
+
+            <h3>Discipline</h3>
+
+            <p>
+                Build productive habits, stay focused on your
+                goals and become intentional about your future.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="ebook-section" id="ebook">
+
+    <div class="tag">EXCLUSIVE FREE RESOURCE</div>
+
+    <h2>
+        Your Next Chapter <span style="color:#d6ad55">Starts Here.</span>
+    </h2>
+
+    <p class="section-desc">
+        Get access to our free wealth-building ebook
+        and start developing the mindset needed for financial growth.
+    </p>
+
+
+    <div class="ebook-card">
+
+        <div class="ebook-cover">
+
+            <h3>
+                THE<br>
+                WEALTH<br>
+                BLUEPRINT
+            </h3>
+
+            <p>THE WEALTH SIGNAL</p>
+
+        </div>
+
+
+        <h2>The Wealth Blueprint</h2>
+
+        <p>
+            A practical beginner's guide to money mindset,
+            financial discipline, saving and building wealth.
+        </p>
+
+
+        <div class="benefits">
+
+            <p><span>✓</span> Develop a wealth-oriented mindset</p>
+
+            <p><span>✓</span> Understand the importance of saving</p>
+
+            <p><span>✓</span> Learn the basics of investing</p>
+
+            <p><span>✓</span> Build better financial habits</p>
+
+            <p><span>✓</span> Create meaningful financial goals</p>
+
+        </div>
+
+
+        <button class="gold-btn" onclick="openLocker()">
+
+            UNLOCK YOUR FREE EBOOK →
+
+        </button>
+
+
+        <p class="locker-note">
+            Complete the sponsored offer to access your free resource.
+            Offer requirements will be displayed before participation.
+        </p>
+
+        <div id="lockerArea" style="display:none;margin-top:25px;">
+
+            <h3 style="color:#d6ad55;margin-bottom:15px;">
+                Complete the offer below
+            </h3>
+
+            <div id="lockerFrame"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="testimonial">
+
+    <h2>Think Bigger. Start Today.</h2>
+
+    <p>
+        Your financial future is influenced by the decisions
+        you make today. Start learning, stay disciplined
+        and keep moving forward.
+    </p>
+
+    <a href="#ebook" class="gold-btn">
+        GET THE FREE GUIDE
+    </a>
+
+</section>
+
+
+<footer>
+
+    <div class="logo">
+        THE WEALTH SIGNAL
+    </div>
+
+    <p>
+        Inspiring financial growth, one mindset at a time.
+    </p>
+
+    <p>
+        © 2026 The Wealth Signal. All Rights Reserved.
+    </p>
+
+    <p>
+        Educational content only. Nothing on this website
+        constitutes financial or investment advice.
+    </p>
+
+</footer>
+
+
+<script>
+
+/*
+CONTENT LOCKER CONFIGURATION
+
+Replace the URL below with your actual
+content locker URL from your CPA network.
+*/
+
+const LOCKER_URL = "PASTE_YOUR_CONTENT_LOCKER_URL_HERE";
+
+
+function openLocker() {
+
+    if (LOCKER_URL === "PASTE_YOUR_CONTENT_LOCKER_URL_HERE") {
+
+        alert("The content locker has not been configured yet.");
+
+        return;
+
+    }
+
+    window.open(LOCKER_URL, "_blank");
+
+}
+
+</script>
+
+</body>
+</html>
